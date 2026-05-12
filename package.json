@@ -1,0 +1,22 @@
+{
+  "name": "pi-wsl-copy-hotfix",
+  "version": "0.1.0",
+  "description": "Persistent pi /copy clipboard hotfix for WSL.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "wsl",
+    "clipboard",
+    "wayland"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pi-wsl-copy-hotfix.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
